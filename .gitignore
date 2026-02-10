@@ -1,0 +1,23 @@
+.venv/
+
+# QGIS and geospatial data
+*.csv
+*.gsheet
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qmd
+*.qix
+*.gpkg
+*.qgz
+*.sbn
+*.sbx
+*.shp.xml
+
+# Local caches
+*.json
+
+# Exported maps
+260207_properties_mapped/
